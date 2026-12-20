@@ -7,11 +7,13 @@
 
 ---
 ## Use Nodejs_update
-1. `chmod u+x *.py`
+1. Update the configuration file - config.yaml with specify values
+2. `chmod u+x *.py`
+3. `python nodejs_update.py`
 
 ### config.yaml
-### nodejs_update.py
 ### read_config.py
+### nodejs_update.py
 
 ---
 ## Author
