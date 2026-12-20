@@ -1,0 +1,29 @@
+# Environment
+sysenv: uat
+
+# New Node.*js Info
+node_new_version: 22.23.5
+updating_node_tar: node-v22.23.5-linux-x64.tar.gz
+sha256: c54118104acc524633b5abe106bbf44a53126ec8b4e5fa105cb92b5d7de8a1a1
+current_node_version: 22.23.1
+
+# Paths
+base_path: /opt
+app_path: /opt/webapp
+backup_path: /opt/node_backup
+dev_ag_node_path: /opt/agent/_work/_tool/node
+
+# Feature Flags
+create_softlink: True
+copy_sentry: True
+copy_pm2: True
+copy_forever: False
+update_bashrc: False
+
+# service start/stop Flag
+start_pm2: True
+enable_pm2: True
+
+#Deprecating
+start_forever: False
+softlink_path: /usr/local/bin
